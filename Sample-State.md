@@ -6,7 +6,7 @@
 					    title: “Clair de Lune”
 					    description: “A beautiful work by Claude Debussy”
 					    genre: “Classical”
-					    compositionDate: 1905
+					    comment_ids: [1,2,3]
 				    }
 		    comments: {
 					    id: 1 
