@@ -35,7 +35,7 @@
     * State: `tracks`
     * Components:
         * `TrackStats`
-            * State: tracks[:id] 
+            * State: `tracks[:id]`
         * `CreateComment`
             * State: `comments`
         * `CommentListBox`
