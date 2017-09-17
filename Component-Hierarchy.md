@@ -1,6 +1,7 @@
 # React Component Hierarchy
 
 ## Functional Component Hierarchy
+
 * `Root`
     * `App`
         * `NavBar`
@@ -8,47 +9,57 @@
         * `Footer`
 
 ## NavBar
-* `NavBar'
+
+* `NavBar`
     * Components:
         * `SessionButtonsContainer` + `SessionButtons`
+            * state: `session`
+
+**Note:** All other components are rendered inside of `MainPage.`
 
 ## Tracks
 
 * `UserProfileContainer` + `UserProfile`
-    * Route:
-    * State:
+    * Route: `/#/:username`
+    * State: users, tracks
     * Components:
         * `UserProfileStats`
+            * State: `users[:id]`
         * `UserProfileTracks`
+            * State: `users[:id].track_ids`
         * `UserProfileTrackItems` 
+            * State: `users[:id]`
 
 * `TrackContainer` 
-    * Route:
-    * State:
+    * Route: `/#/:username/:track_id`
+    * State: `tracks`
     * Components:
         * `TrackStats`
+            * State: tracks[:id] 
         * `CreateComment`
+            * State: `comments`
         * `CommentListBox`
+            * State: `tracks[:id].comment_ids`
         * `Comment Items`
+            * state: 'comments[:id]`
 
-* `SongFormContainer`
-    * Route:
-    * State:
-    * Components:
+* `TrackFormContainer` + `TrackForm`
+    * Route: `/#/upload`
+    * State: errors.trackForm
         
-
 ## Search
+
 * `SearchContainer`
-    * Route:
-    * State: 
-    * Components
+    * Route: `/#/search`
+    * State: `search_results`
+    * Components: 
         * `SearchIndex`
+            * State: 'search_results`
         * `SearchResultItem`
+            * State: 'search_results`
 
 ## Session 
+
 * `SessionFormContainer` + `SessionForm`
-    * Routes:
-    * State:
-    * Components:
-        * `LogInForm`
-        * `SignUpForm`
+    * Routes: `/#/login` and `/#/signup`
+    * State: `errors`
