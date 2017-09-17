@@ -8,17 +8,17 @@
 
 ## `tracks`
 * `GET /api/tracks` - returns tracks for search and profile feature
-* `GET /api/track/:track_id` - return a track for the show feature
+* `GET /api/tracks/:track_id` - return a track for the show feature
 * `POST /api/tracks` - creates a new track
-* `UPDATE /api/track/:track_id` - update track information
-* `DELETE /api/track/:track_id` - deletes a track
+* `UPDATE /api/tracks/:track_id` - update track information
+* `DELETE /api/tracks/:track_id` - deletes a track
 
 ## `comments`
 
 * `GET /api/:track_id/comments` - get comments by track ID
 * `POST /api/:track_id/comments` - creates a comment
-* `UPDATE /api/comment/:comment_id` - updates a comment
-* `DELETE /api/comment/:comment_id` - deletes a comment
+* `UPDATE /api/comments/:comment_id` - updates a comment
+* `DELETE /api/comments/:comment_id` - deletes a comment
 
 ---
 
