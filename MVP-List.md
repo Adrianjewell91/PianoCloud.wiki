@@ -10,7 +10,7 @@ PianoCloud, a SoundCloud clone, is an online music-sharing community that offers
 	* Smooth, bug-free navigation
 	* Adequate and appropriate seeds to demonstrate the feature
 5. ### Play Songs with Progress Bar with Continuous Play
-	* Music plays asynchronously with progress bar on the main page, and in the html footer.
+	* Music plays asynchronously with progress bar.
 	* Adequate styling
 	* Smooth, bug-free navigation
 6. ### Track Comments.
