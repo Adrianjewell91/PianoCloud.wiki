@@ -19,10 +19,10 @@ PianoCloud, a SoundCloud clone, is an online music-sharing community that offers
 	* Smooth, bug-free navigation
 	* Adequate and appropriate seeds to demonstrate the feature
 7. ### User Pages
-        * Users have a profile that displays their songs. 
-        * Adequate styling
-        * Smooth, bug-free navigation
-        * Adequate and appropriate seeds to demonstrate the feature
+    * Users have a profile that displays their songs. 
+    * Adequate styling
+    * Smooth, bug-free navigation
+    * Adequate and appropriate seeds to demonstrate the feature
 
 
 
