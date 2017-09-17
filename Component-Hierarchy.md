@@ -21,7 +21,7 @@
 
 * `UserProfileContainer` + `UserProfile`
     * Route: `/#/:username`
-    * State: users, tracks
+    * State: `users`, `tracks`
     * Components:
         * `UserProfileStats`
             * State: `users[:id]`
@@ -36,8 +36,8 @@
     * Components:
         * `TrackStats`
             * State: `tracks[:id]`
-        * `CreateComment`
-            * State: `comments`
+        * `CommentForm`
+            * State: `errors.comments`
         * `CommentListBox`
             * State: `tracks[:id].comment_ids`
         * `Comment Items`
@@ -45,7 +45,7 @@
 
 * `TrackFormContainer` + `TrackForm`
     * Route: `/#/upload`
-    * State: errors.trackForm
+    * State: `errors.trackForm`
         
 ## Search
 
@@ -54,12 +54,12 @@
     * State: `search_results`
     * Components: 
         * `SearchIndex`
-            * State: 'search_results`
+            * State: `search_results`
         * `SearchResultItem`
-            * State: 'search_results`
+            * State: `search_results`
 
 ## Session 
 
 * `SessionFormContainer` + `SessionForm`
     * Routes: `/#/login` and `/#/signup`
-    * State: `errors`
+    * State: `errors.login`
