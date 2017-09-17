@@ -35,8 +35,8 @@
 		    loading: false
 		    }
 	    errors: {
-		    login: [“username can’t be blank”]
-		    songForm: [“song must have a title”]
+		    session: [“username can’t be blank”]
+		    trackForm: [“song must have a title”]
 		    commentForm: [“comment must have a body”]
 		    }
 	    session: { 
