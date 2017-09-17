@@ -4,9 +4,9 @@
 | column name      | data type | details               |
 |------------------|-----------|-----------------------|
 | :id              | integer   | not null, primary key |
-| :username        | string    | not null, indexed     |
+| :username        | string    | not null, indexed, unique     |
 | :password_digest | string    | not null              |
-| :session_token   | string    | not null              |
+| :session_token   | string    | not null, indexed, unique              |
 | :name            | string    | not null              |
 | :location        | string    | not null              |
 
@@ -20,15 +20,31 @@
 | :tags        | string    |                       |
 | :user_id     | string    | not null              |
 
+* index on `[:user_id, :title], unique: true`
 
 ## `comments`
+
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | :id          | integer   | not null, primary key |
-| :title       | string    | not null              |
-| :description | body      |                       |
-| :track_id    | integer   | not_null              |
-| :author_id     | integer   | not_null              |
+| :body        | body      |                       |
+
+## `comments_to_tracks`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| :comment_id | integer   | not null, foreign key |
+| ordinal     | integer   | not null              |
+| :track_id   | integer   | not null, foreign key |
+
+## `comments_to_user`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| :comment_id | integer   | not null, foreign key |
+| ordinal     | integer   | not null              |
+| :author_id   | integer    | not null, foreign key |
+
 
 * `user_id` references `user`
 * `track_id` references `track`
