@@ -24,7 +24,7 @@
 					    location: “Leipzig, Germany”
 				    2: { 
 					    id: 1,
-					    username: “clouded”
+					    username: “ClaudeD”
 					    image_url: 
     “https://upload.wikimedia.org/wikipedia/commons/f/f9/Claude_Debussy_ca_1908%2C_foto_av_F%C3%A9lix_Nadar.jpg”
 					    name: “Claude Debussy”
