@@ -30,7 +30,6 @@
 					    name: “Claude Debussy”
 				    	    location: “Paris, France”
 			      } 
-		    search_results: { users: {}, tracks: {} }
 		    }
 	    ui: {
 		    loading: false
