@@ -14,11 +14,6 @@
 					    track_id: 1
 					    author_id: 1
 				    }
-		    search_results: {
-			    users: { 
-					    }
-			    tracks: {
-					    }
 		    users: {
 				    1: { 
 					    id: 1,
@@ -35,6 +30,7 @@
 					    name: “Claude Debussy”
 				    	    location: “Paris, France”
 			      } 
+		    search_results: { users: {}, tracks: {} }
 		    }
 	    ui: {
 		    loading: false
