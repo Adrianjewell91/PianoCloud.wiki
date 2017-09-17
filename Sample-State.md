@@ -1,1 +1,53 @@
 # Sample State
+     {
+	    entities: {
+		    songs: {		
+                                            id: 1
+					    title: “Clair de Lune”
+					    description: “A beautiful work by Claude Debussy”
+					    genre: “Classical”
+					    compositionDate: 1905
+				    }
+		    comments: {
+					    id: 1 
+				    	    body: “This piece is so relaxing!”
+					    track_id: 1
+					    author_id: 1
+				    }
+		    search_results: {
+			    users: { 
+					    }
+			    tracks: {
+					    }
+		    users: {
+				    1: { 
+					    id: 1,
+					    username: “iAmJohann”
+					    image_url: 
+    "https://upload.wikimedia.org/wikipedia/commons/6/6a/Johann_Sebastian_Bach.jpg"
+					    name: “Johann Sebastian Bach”
+					    location: “Leipzig, Germany”
+				    2: { 
+					    id: 1,
+					    username: “clouded”
+					    image_url: 
+    “https://upload.wikimedia.org/wikipedia/commons/f/f9/Claude_Debussy_ca_1908%2C_foto_av_F%C3%A9lix_Nadar.jpg”
+					    name: “Claude Debussy”
+				    	    location: “Paris, France”
+			      } 
+		    }
+	    ui: {
+		    loading: false
+		    }
+	    errors: {
+		    login: [“username can’t be blank”]
+		    songForm: [“song must have a title”]
+		    commentForm: [“comment must have a body”]
+		    }
+	    session: { 
+		    currentUser: {
+					    username: “chopin1234”
+					    session_token: “402h9843y5f2y34jofiwu”
+				        }
+		    }
+    }
