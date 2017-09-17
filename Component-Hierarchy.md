@@ -41,7 +41,7 @@
         * `CommentListBox`
             * State: `tracks[:id].comment_ids`
         * `Comment Items`
-            * state: 'comments[:id]`
+            * state: `comments[:id]`
 
 * `TrackFormContainer` + `TrackForm`
     * Route: `/#/upload`
