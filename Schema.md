@@ -19,6 +19,7 @@
 | :genre       | string    |                       |
 | :tags        | string    |                       |
 | :user_id     | string    | not null              |
+| :source_url  | string    | not null, indexed     |
 
 * index on `[:user_id, :title], unique: true`
 
