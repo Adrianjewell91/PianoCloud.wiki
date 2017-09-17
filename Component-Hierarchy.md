@@ -40,7 +40,7 @@
             * State: `errors.comments`
         * `CommentListBox`
             * State: `tracks[:id].comment_ids`
-        * `Comment Items`
+        * `CommentItems`
             * state: `comments[:id]`
 
 * `TrackFormContainer` + `TrackForm`
