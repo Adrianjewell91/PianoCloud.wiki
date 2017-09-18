@@ -30,7 +30,7 @@
 					    name: “Claude Debussy”
 				    	    location: “Paris, France”
 			      }
-                nowPlaying: {track_id: 1} 
+                nowPlaying: [1, 8, 5] // First index is current playing; next elements are in the queue. 
 		    }
 	    ui: {
 		    loading: false
