@@ -32,7 +32,7 @@
 			      }
                 nowPlaying: [ {title, description, image_thumbnail, file_url},
                               {title, description, image_thumbnail, file_url},
-                              {title, description, image_thumbnail, file_url}] //next elements are in queue 
+                              {title, description, image_thumbnail, file_url}] //elements after the first are in queue 
 		    }
 	    ui: {
 		    loading: false
