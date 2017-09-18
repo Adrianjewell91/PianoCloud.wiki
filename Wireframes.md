@@ -3,7 +3,7 @@
 ## Root 
 ![Root](https://github.com/Adrianjewell91/PianoCloud/blob/master/FSP/wireframes/root.png)
 ---
-## Session - Login
+## Session 
 ![Login](https://github.com/Adrianjewell91/PianoCloud/blob/master/FSP/wireframes/login.png)
 ---
 ## Search 
