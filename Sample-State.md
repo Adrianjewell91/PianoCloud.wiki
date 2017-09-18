@@ -30,7 +30,9 @@
 					    name: “Claude Debussy”
 				    	    location: “Paris, France”
 			      }
-                nowPlaying: [1, 8, 5] // First index is current playing; next elements are in the queue. 
+                nowPlaying: [ {title, description, image_thumbnail, file_url},
+                              {title, description, image_thumbnail, file_url},
+                              {title, description, image_thumbnail, file_url}] //next elements are in queue 
 		    }
 	    ui: {
 		    loading: false
@@ -42,8 +44,8 @@
 		    }
 	    session: { 
 		    currentUser: {
-					    username: “chopin1234”
-					    session_token: “402h9843y5f2y34jofiwu”
+					    username: “chopin1234”,
+					    id: 10
 				        }
 		    }
     }
