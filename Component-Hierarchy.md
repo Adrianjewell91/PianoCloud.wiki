@@ -36,6 +36,8 @@
     * Components:
         * `TrackStats`
             * State: `tracks[:id]`
+        * `UserItem`
+            * State: `users`
         * `CommentForm`
             * State: `errors.comments`
         * `CommentListBox`
@@ -54,9 +56,11 @@
     * State: `search_results`
     * Components: 
         * `SearchIndex`
-            * State: `search_results`
-        * `SearchResultItem`
-            * State: `search_results`
+            * State: `entities`
+        * `TrackItem`
+            * State: `tracks`
+        * `UserItem`
+            * State: `users`
 
 ## Session 
 
