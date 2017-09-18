@@ -4,6 +4,7 @@
 
 ## `users`
 * `GET /api/users` - returns user information for the user search feature.
+* `GET /api/users/:user_id` - returns user information for the user-page feature.
 * `POST /api/users` - creates a user for the sign-up feature.
 
 ## `tracks`
@@ -15,8 +16,8 @@
 
 ## `comments`
 
-* `GET /api/:track_id/comments` - get comments by track ID
-* `POST /api/:track_id/comments` - creates a comment
+* `GET /api/tracks/:track_id/comments` - get comments by track ID
+* `POST /api/tracks/:track_id/comments` - creates a comment
 * `UPDATE /api/comments/:comment_id` - updates a comment
 * `DELETE /api/comments/:comment_id` - deletes a comment
 
