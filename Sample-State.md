@@ -1,7 +1,7 @@
 # Sample State
      {
 	    entities: {
-		    songs: {		
+		    tracks: {		
                                         id: 1
 					    title: “Clair de Lune”
 					    description: “A beautiful work by Claude Debussy”
