@@ -3,7 +3,7 @@ Welcome to the PianoCloud wiki!
 # PianoCloud Proposal
  
 
-[PianoCloud Heroku](https://pianocloud.herokuapp.com/) (This link should work now :p) 
+[PianoCloud Heroku](https://pianocloud.herokuapp.com/) 
 * [MVP List](mvp-list)
 * [Wireframes](wireframes)
 * [Component Hierarchy](component-hierarchy)
